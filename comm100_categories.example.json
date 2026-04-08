@@ -1,0 +1,16 @@
+{
+  "categories": [
+    {
+      "id": "old-root-category-guid",
+      "name": "Payments",
+      "parentId": "00000000-0000-0000-0000-000000000000",
+      "order": 0
+    },
+    {
+      "id": "old-child-category-guid",
+      "name": "Withdrawals",
+      "parentId": "old-root-category-guid",
+      "order": 1
+    }
+  ]
+}
